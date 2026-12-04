@@ -1,11 +1,13 @@
-# Layout de referencia (aportado por el usuario el 2026-12-04).
+# Layout de referencia (aportado por el usuario el 2026-12-04, corregido el mismo día).
 # Medidas aproximadas sobre el alto/ancho del frame 9:16. A calibrar con pruebas.
 
 nombre: partido_camara_arriba
 formato: "9:16"
 
 fondo:
-  tipo: "version desenfocada y oscurecida del propio juego, rellena todo el frame"
+  tipo: "el propio juego a pantalla completa, ligeramente oscurecido, SIN desenfoque"
+  oscurecido_pct: "15-25 (a calibrar)"
+  calidad: "la mejor posible según plataforma y recursos (ver bloque calidad)"
 
 camara_streamer:
   posicion: arriba
@@ -16,19 +18,29 @@ camara_streamer:
   nota: "el streamer debe quedar completo y centrado dentro de la tarjeta"
 
 juego:
-  posicion: debajo de la camara
-  ancho_pct: 100
-  rango_vertical_pct: [30, 96]
-  nota: "que se vea la accion principal (por ejemplo el coche o el personaje) sin que la camara ni el texto la tapen"
+  posicion: "capa de fondo, visible a todo el ancho por debajo y alrededor de la camara"
+  rango_vertical_visible_pct: [30, 96]
+  recorte: "recorte vertical centrado en la accion principal (coche, personaje, objetivo)"
+  nota: "ni la camara ni el texto deben tapar la accion principal"
 
 subtitulos:
-  modo: "palabra a palabra o frase muy corta, enfatizando la palabra que se dice"
-  posicion_vertical_pct: [37, 43]   # centrados, justo entre la camara y el juego
-  alineacion: centro
-  estilo: "letra muy grande, blanca con contorno negro grueso, tipografia estilo videojuego urbano"
+  modo: "grupos de 2 a 3 palabras, resaltando la palabra que se dice en ese momento"
+  max_palabras: 3
   max_lineas: 1
+  posicion_vertical_pct: [37, 43]   # misma altura que la referencia: entre la camara y la zona de accion
+  alineacion: centro
+  tipografia: "la de la referencia (estilo videojuego urbano), blanca con contorno negro"
+  tamano: "mediano: que el grupo de 3 palabras ocupe como máximo ~70% del ancho; más pequeño que en la referencia para no ser invasivo"
+  contorno: "negro, grosor moderado"
+  legibilidad: "debe leerse bien sobre fondo claro y oscuro; si no, aumentar contorno o sombra"
   nota: "al ir en el centro y no abajo, no choca con la interfaz de TikTok/Instagram/YouTube"
-  fuente_tipografica: "pendiente: elegir una fuente de estilo similar con licencia que permita uso comercial"
+  licencia_fuente: "verificar que la fuente permita uso comercial antes de fijarla; si no, usar una de estilo parecido que sí"
+
+calidad:
+  fuente_minima: "1080p; preferible 1080p60 del VOD o directo (origen Twitch/Kick/YouTube)"
+  exportacion_corto: "1080x1920, 30 o 60 fps según el origen, bitrate alto, codec H.264 (compatibilidad) — a validar por plataforma"
+  aviso: "recortar el juego a vertical amplia el recorte (~1.8x sobre un origen 16:9 de 1080p); la nitidez depende del origen. Si hay una fuente mejor (descarga original del streamer, 1440p), usarla."
+  nitidez: "aplicar un afilado leve en el reescalado; no usar suavizados que 'lleguen a emborronar'"
 
 transiciones:
-  juego_pantalla_completa: "permitido en jugadas clave; el juego ocupa todo el frame y la camara desaparece o se reduce"
+  juego_pantalla_completa: "permitido en jugadas clave; la camara desaparece o se reduce y el juego queda sin tapar"

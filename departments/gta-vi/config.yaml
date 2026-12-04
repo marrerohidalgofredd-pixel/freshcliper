@@ -6,10 +6,7 @@ cuentas:
   instagram: 
   youtube: 
 formatos: [corto, largo]    # cortos/reels + capítulos de directos
-estilo:
-  layout: "con camara: pantalla partida (streamer arriba, juego abajo); sin camara: pantalla completa; transicion a juego completo en jugadas clave"
-  subtitulos: "dinamicos, zona segura, max 2 lineas"
-  musica: "sin musica con copyright"
+estilo: estilo/layout-partido.yaml
 equipo:
   encargado: true
   cazador: true
@@ -18,6 +15,8 @@ equipo:
   publicador: true
 reglas_extra:
   - "Mantener visibles streamer y juego en layout partido"
+  - "Subtítulos: 2-3 palabras, una línea, altura 37-43%, no invasivos"
+  - "Fondo: el propio juego oscurecido, sin desenfoque"
 frecuencia_publicacion:
   tiktok: 
   instagram: 
