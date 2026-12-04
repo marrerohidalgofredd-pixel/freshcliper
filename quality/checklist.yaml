@@ -1,0 +1,30 @@
+# Reglas de visto bueno (valores iniciales, a ajustar con pruebas)
+
+corto:
+  formato: "9:16"
+  resolucion_min: "1080x1920"
+  duracion_seg: {min: 15, max: 60}
+  hook_primeros_seg: 2
+  subtitulos:
+    obligatorios: true
+    posicion_vertical: "zona segura, evitando la interfaz de la plataforma"   # definir porcentaje exacto
+    max_lineas: 2
+  audio: {normalizado: true, sin_clipping: true}
+
+largo:
+  formato: "16:9"
+  resolucion_min: "1920x1080"
+  capitulos: true
+  miniatura: true
+
+encuadre:
+  streamer_con_camara:
+    layout_partido: {arriba: streamer, abajo: juego}
+    transicion_pantalla_completa_juego: permitido
+  sin_camara: pantalla_completa
+
+rechazo_automatico:
+  - marca_de_agua_de_otra_plataforma
+  - subtitulos_cortados
+  - audio_con_musica_con_copyright
+  - fuente_no_autorizada

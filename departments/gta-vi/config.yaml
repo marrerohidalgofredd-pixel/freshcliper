@@ -1,0 +1,24 @@
+nombre: GTA VI
+nicho: gaming (GTA VI y contenido relacionado)
+fuentes: [wescol, tomateking, el rubius, lit killa]   # ver sources/streamers.yaml
+cuentas:
+  tiktok: 
+  instagram: 
+  youtube: 
+formatos: [corto, largo]    # cortos/reels + capítulos de directos
+estilo:
+  layout: "con camara: pantalla partida (streamer arriba, juego abajo); sin camara: pantalla completa; transicion a juego completo en jugadas clave"
+  subtitulos: "dinamicos, zona segura, max 2 lineas"
+  musica: "sin musica con copyright"
+equipo:
+  encargado: true
+  cazador: true
+  cortador: true
+  editor: true
+  publicador: true
+reglas_extra:
+  - "Mantener visibles streamer y juego en layout partido"
+frecuencia_publicacion:
+  tiktok: 
+  instagram: 
+  youtube: 

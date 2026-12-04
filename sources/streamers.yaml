@@ -1,0 +1,30 @@
+# Fuentes autorizadas. Solo se clipea de aquí.
+# Para cada streamer guardar la prueba del permiso y sus condiciones.
+
+streamers:
+  - nombre: wescol
+    plataforma: 
+    permiso_clips: true
+    prueba_permiso: ""      # enlace al comunicado/normas
+    condiciones: {credito: null, monetizacion: null, directos_completos: null}
+    departamentos: [gta-vi]
+  - nombre: tomateking
+    plataforma: 
+    permiso_clips: true
+    prueba_permiso: ""
+    condiciones: {credito: null, monetizacion: null, directos_completos: null}
+    departamentos: [gta-vi]
+  - nombre: el rubius
+    plataforma: 
+    permiso_clips: true
+    prueba_permiso: ""
+    condiciones: {credito: null, monetizacion: null, directos_completos: null}
+    departamentos: [gta-vi]
+  - nombre: lit killa
+    plataforma: 
+    permiso_clips: true
+    prueba_permiso: ""
+    condiciones: {credito: null, monetizacion: null, directos_completos: null}
+    departamentos: [gta-vi]
+
+# Más streamers: se añaden aquí.

@@ -1,0 +1,25 @@
+# Plantilla de departamento. Copiar a departments/<nicho>/ y rellenar.
+
+nombre: 
+nicho: 
+fuentes: []            # ids de sources/streamers.yaml u otras fuentes autorizadas
+cuentas:
+  tiktok: 
+  instagram: 
+  youtube: 
+formatos: [corto, largo]
+estilo:
+  layout: 
+  subtitulos: 
+  musica: 
+equipo:
+  encargado: true
+  cazador: true
+  cortador: true
+  editor: true
+  publicador: true
+reglas_extra: []       # se suman a quality/checklist.yaml
+frecuencia_publicacion:
+  tiktok: 
+  instagram: 
+  youtube: 
