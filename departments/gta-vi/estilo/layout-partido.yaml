@@ -7,7 +7,7 @@ formato: "9:16"
 fondo:
   tipo: "el propio juego a pantalla completa, ligeramente oscurecido, SIN desenfoque"
   oscurecido_pct: "15-25 (a calibrar)"
-  calidad: "la mejor posible según plataforma y recursos (ver bloque calidad)"
+  calidad: "ver bloque calidad"
 
 camara_streamer:
   posicion: arriba
@@ -29,18 +29,26 @@ subtitulos:
   max_lineas: 1
   posicion_vertical_pct: [37, 43]   # misma altura que la referencia: entre la camara y la zona de accion
   alineacion: centro
-  tipografia: "la de la referencia (estilo videojuego urbano), blanca con contorno negro"
-  tamano: "mediano: que el grupo de 3 palabras ocupe como máximo ~70% del ancho; más pequeño que en la referencia para no ser invasivo"
+  tamano: "mediano: que el grupo de 3 palabras ocupe como maximo ~70% del ancho; mas pequeno que en la referencia para no ser invasivo"
   contorno: "negro, grosor moderado"
   legibilidad: "debe leerse bien sobre fondo claro y oscuro; si no, aumentar contorno o sombra"
   nota: "al ir en el centro y no abajo, no choca con la interfaz de TikTok/Instagram/YouTube"
-  licencia_fuente: "verificar que la fuente permita uso comercial antes de fijarla; si no, usar una de estilo parecido que sí"
+  tipografia:
+    principal: "Pricedown Black (Typodermic). Es la fuente del estilo GTA (desde GTA III en adelante). Blanca con contorno negro."
+    licencia: >
+      Segun la pagina de Typodermic en DaFont, la licencia de escritorio permite uso comercial gratuito
+      en trabajos terminados, incluidos videos. NO cubre incrustarla en apps, web, software o SaaS.
+      Otras fuentes antiguas la listan como solo uso personal: antes de monetizar, confirmar en
+      typodermicfonts.com/pricedown y guardar una copia de la licencia en el repo.
+    alternativas_licencia_abierta: ["Bungee", "Passion One", "Bowlby One", "Anton"]   # SIL Open Font License, uso comercial libre
+    regla: "si la licencia de Pricedown no se confirma, usar la alternativa abierta mas parecida"
 
 calidad:
-  fuente_minima: "1080p; preferible 1080p60 del VOD o directo (origen Twitch/Kick/YouTube)"
-  exportacion_corto: "1080x1920, 30 o 60 fps según el origen, bitrate alto, codec H.264 (compatibilidad) — a validar por plataforma"
-  aviso: "recortar el juego a vertical amplia el recorte (~1.8x sobre un origen 16:9 de 1080p); la nitidez depende del origen. Si hay una fuente mejor (descarga original del streamer, 1440p), usarla."
-  nitidez: "aplicar un afilado leve en el reescalado; no usar suavizados que 'lleguen a emborronar'"
+  objetivo: "1080p60"
+  fuente_minima: "1080p60 del VOD o directo (origen Twitch/Kick/YouTube); si hay mejor origen (descarga original del streamer, 1440p), usarlo"
+  exportacion_corto: "1080x1920 a 60 fps, bitrate alto, H.264 (compatibilidad) — validar limites de cada plataforma"
+  aviso: "recortar el juego a vertical amplia el recorte (~1.8x sobre un origen 16:9 de 1080p); la nitidez depende del origen"
+  nitidez: "afilado leve en el reescalado; evitar suavizados que emborronen"
 
 transiciones:
   juego_pantalla_completa: "permitido en jugadas clave; la camara desaparece o se reduce y el juego queda sin tapar"
