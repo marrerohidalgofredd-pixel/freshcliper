@@ -1,0 +1,34 @@
+# Layout de referencia (aportado por el usuario el 2026-12-04).
+# Medidas aproximadas sobre el alto/ancho del frame 9:16. A calibrar con pruebas.
+
+nombre: partido_camara_arriba
+formato: "9:16"
+
+fondo:
+  tipo: "version desenfocada y oscurecida del propio juego, rellena todo el frame"
+
+camara_streamer:
+  posicion: arriba
+  forma: "tarjeta con esquinas redondeadas y sombra suave"
+  ancho_pct: 78          # margen de ~10% a cada lado
+  alto_pct: 23
+  inicio_vertical_pct: 7 # deja libre la franja superior de la interfaz de la plataforma
+  nota: "el streamer debe quedar completo y centrado dentro de la tarjeta"
+
+juego:
+  posicion: debajo de la camara
+  ancho_pct: 100
+  rango_vertical_pct: [30, 96]
+  nota: "que se vea la accion principal (por ejemplo el coche o el personaje) sin que la camara ni el texto la tapen"
+
+subtitulos:
+  modo: "palabra a palabra o frase muy corta, enfatizando la palabra que se dice"
+  posicion_vertical_pct: [37, 43]   # centrados, justo entre la camara y el juego
+  alineacion: centro
+  estilo: "letra muy grande, blanca con contorno negro grueso, tipografia estilo videojuego urbano"
+  max_lineas: 1
+  nota: "al ir en el centro y no abajo, no choca con la interfaz de TikTok/Instagram/YouTube"
+  fuente_tipografica: "pendiente: elegir una fuente de estilo similar con licencia que permita uso comercial"
+
+transiciones:
+  juego_pantalla_completa: "permitido en jugadas clave; el juego ocupa todo el frame y la camara desaparece o se reduce"
